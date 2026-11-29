@@ -15,3 +15,5 @@ A 10-question quiz (HTML, CSS, JavaScript, Git, SQL, REST) in Arabic with a 20-s
 
 ## Run
 Open `index.html`.
+
+Features: shuffled questions and options on every run, 20 second timer per question, progress bar, answer streak, best score saved in the browser.
